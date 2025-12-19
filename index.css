@@ -1,0 +1,110 @@
+:root{
+  --bg: #120f1a;
+  --text: #f5f3fb;
+  --muted: rgba(245,243,251,0.75);
+
+  --accent: #e6b7ff;   /* lavender */
+  --accent2: #b8f2e6;  /* mint */
+  --accent3: #ffd6e8;  /* blush */
+
+  --ring: 0 0 0 0.2rem rgba(230,183,255,0.35);
+  --shadow: 0 12px 40px rgba(0,0,0,0.45);
+  --radius: 20px;
+}
+
+body{
+  background:
+    radial-gradient(700px 500px at 15% 10%, rgba(230,183,255,0.25), transparent 60%),
+    radial-gradient(600px 450px at 85% 20%, rgba(184,242,230,0.22), transparent 55%),
+    radial-gradient(800px 600px at 50% 110%, rgba(255,214,232,0.25), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  font-family: Roboto, Arial, sans-serif;
+}
+
+.bg-body-tertiary{
+  background-color: transparent !important;
+}
+
+/* Branding */
+.brand-sigil{
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  box-shadow: 0 0 18px rgba(230,183,255,0.6);
+}
+
+.brand-title{
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+/* Search */
+#search-field-wrapper{
+  min-width: 500px;
+}
+
+@media (max-width: 480px){
+  #search-field-wrapper{
+    min-width: auto;
+  }
+}
+
+.form-control{
+  background: rgba(255,255,255,0.1) !important;
+  border: 1px solid rgba(255,255,255,0.2) !important;
+  color: var(--text) !important;
+}
+
+.form-control:focus{
+  box-shadow: var(--ring) !important;
+}
+
+/* Badges */
+.badge{
+  cursor: pointer;
+  margin: 0.25rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.18);
+  transition: all 150ms ease;
+}
+
+
+/* Video cards */
+.video-card{
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.14),
+    rgba(255,255,255,0.06)
+  );
+  border-radius: var(--radius);
+  padding: 14px;
+  box-shadow: var(--shadow);
+  height: 100%;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+
+.video-frame{
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  border: none;
+}
+
+.video-meta{
+  margin-top: 10px;
+}
+
+.video-title{
+  font-size: 0.95rem;
+}
+
+.video-channel{
+  font-size: 0.8rem;
+  color: var(--muted);
+}

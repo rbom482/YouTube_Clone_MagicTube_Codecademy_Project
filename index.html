@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MagicTube ✨</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  />
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-body" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <span class="brand-sigil">☾</span>
+        <span class="brand-title">MagicTube</span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#nav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <div class="navbar-nav me-auto"></div>
+
+        <div class="navbar-nav me-auto">
+          <div class="input-group" id="search-field-wrapper">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Type words to search for..."
+              id="search-text"
+            />
+            <button
+              class="btn btn-outline-secondary"
+              type="button"
+              onclick="searchYTVideos()"
+            >
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+        </div>
+
+      
+  </nav>
+
+  <main class="container py-3">
+    <!-- Badges -->
+    <div class="text-center mb-3">
+      <span class="badge text-bg-dark fs-6">Software Development</span>
+      <span class="badge text-bg-dark fs-6">Cooking</span>
+      <span class="badge text-bg-dark fs-6">South Jersey</span>
+      <span class="badge text-bg-dark fs-6">Job Search</span>
+      <span class="badge text-bg-dark fs-6">College Search</span>
+      <span class="badge text-bg-dark fs-6">Side Hustles that Work</span>
+      <span class="badge text-bg-dark fs-6">Gaming</span>
+      <span class="badge text-bg-dark fs-6">Romantasy</span> 
+      <span class="badge text-bg-dark fs-6">Table-top Gaming</span>
+      <span class="badge text-bg-dark fs-6">History</span>
+    </div>
+
+    <!-- Clear button -->
+    <div class="text-center mb-3">
+      <button class="btn btn-sm btn-outline-secondary" onclick="clearResults()">
+        Clear results
+      </button>
+    </div>
+
+    <!-- Status -->
+    <div id="status-area" class="text-center mb-3"></div>
+
+    <!-- Videos -->
+    <div class="row g-3" id="videos-list"></div>
+  </main>
+
+  <script src="https://kit.fontawesome.com/b957a6364d.js" crossorigin="anonymous"></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+
+    <script src="config.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
